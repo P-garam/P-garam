@@ -23,14 +23,11 @@ Dongguk University · MonoFlow · MEVI
 | **MonoFlow** | AI Product & Platform Development Intern | Sep 2026 – Present |
 | **[MEVI](https://mevi-team.github.io/)** | Co-founder · Developer | 2026 – Present |
 
-### MonoFlow
+### MonoFlow — AI Product & Platform Development
 
-- **MonoRouter:** Developing a multi-provider LLM gateway with an OpenAI-compatible API, model routing, authentication, usage tracking, billing, payments and an operations console. Deployed on AWS; internal testing in progress.
-- **MonoGPT:** Developed an input preprocessing algorithm to improve image generation quality, investigated failures and performed service QA.
-- Participated in B2B customer meetings, product demonstrations and AI service training.
-- Received an offer to continue working alongside university studies after the internship.
+Working on enterprise generative AI quality improvement and multi-LLM API platform development. Participated in B2B customer meetings, demonstrations and AI service training, and received an offer to continue working alongside university studies after the internship.
 
-[MonoGPT](https://monogpt.kr/) · [Product overview](https://monogpt.kr/about) · [MonoRouter documentation](https://monogpt.kr/support/kr/collections/monorouter)
+Projects: [MonoRouter](#monorouter) · [MonoGPT](#monogpt)
 
 ## Awards
 
@@ -42,11 +39,70 @@ Dongguk University · MonoFlow · MEVI
 
 ## Featured Projects
 
-### 01 · SoundVisualizer — SOVIS
+| Project | Role | Highlights |
+| :--- | :--- | :--- |
+| **[MonoRouter](#monorouter)** | AI Platform Developer | Multi-LLM API · authentication · routing · billing · AWS deployment |
+| **[MonoGPT](#monogpt)** | AI Developer | Image-generation input preprocessing and quality improvement |
+| **[SoundVisualizer](#soundvisualizer)** | AI Inference Engineer | Real-time audio AI · Windows/Android releases · three competition distinctions |
+| **[MARC 2026](#marc-2026)** | Team Leader · AI System Lead | Multi-camera detection · spatial reasoning · 3D coordinates |
+| **[CampusScanner](#campusscanner)** | Co-founder · Developer | International program discovery · data pipeline · public beta |
+| **[TravelBirdy](#travelbirdy)** | AI & Data Lead | Tourism data normalization · AI recommendation server · integration |
+| **[A Cinematic Journey](#a-cinematic-journey)** | Solo Developer | AI itineraries · usage passes · PDF · web deployment |
+| **[BDA Power Forecasting](#bda-power-forecasting)** | Data & ML Developer | Prophet + XGBoost time-series forecasting |
+
+---
+
+### MonoRouter
+
+**Professional experience · MonoFlow | AI Platform Developer**
+
+A multi-provider LLM gateway offering an OpenAI-compatible API with integrated authentication, routing, usage and cost management.
+
+**Key implementations**
+
+- API gateway, model/provider catalog, adapters, routing selection and failure handling.
+- API key issuance, validation, revocation and BYOK management structure.
+- Usage events, cost reservation, settlement, recovery, credits and payment flows.
+- Operations console, enterprise inquiry form and email notifications.
+- AWS deployment and domain connection; internal testing in progress.
+
+`TypeScript` `Node.js` `PostgreSQL` `SQLite` `AWS` `LLM APIs`
+
+**[Official documentation](https://monogpt.kr/support/kr/collections/monorouter)**
+
+---
+
+### MonoGPT
+
+**Professional experience · MonoFlow | AI Developer**
+
+An enterprise generative AI service where I worked on image-generation input quality and service reliability.
+
+**Key implementations and improvements**
+
+- Reproduced image-generation failures and analyzed requests and model invocation conditions.
+- Developed input preprocessing to adjust requests before model invocation.
+- Compared before/after results under the same conditions and performed service QA.
+- Checked audit-log CSV issues, evaluated LLM Wiki personalization and investigated external MCP integration.
+
+`Generative AI` `Input Preprocessing` `QA` `MCP`
+
+**[Service](https://monogpt.kr/) · [Product overview](https://monogpt.kr/about)**
+
+---
+
+### SoundVisualizer
 
 A Windows and Android accessibility product that visualizes sound direction, intensity and categories in real time for deaf and hard-of-hearing users.
 
+<p align="center">
+  <a href="https://github.com/SOVIS-TEAM/SoundVisualizer-Windows"><img src="https://raw.githubusercontent.com/SOVIS-TEAM/SoundVisualizer-Windows/main/docs/images/readme_screens.png" alt="SoundVisualizer Windows overlay" width="48%"></a>
+  <a href="https://github.com/SOVIS-TEAM/SoundVisualizer-Android"><img src="https://raw.githubusercontent.com/SOVIS-TEAM/SoundVisualizer-Android/develop/docs/images/readme_banner.png" alt="SoundVisualizer Android overlay" width="48%"></a>
+</p>
+
 **Role:** AI Inference Engineer · Windows / Android AI
+
+**Key implementations and improvements**
 
 - Implemented audio preprocessing, including 16 kHz mono conversion, log-mel alignment and training data normalization.
 - Mapped 521 YAMNet ONNX classes into three categories, experimented with transfer learning and integrated a Gunshot Booster.
@@ -57,14 +113,20 @@ A Windows and Android accessibility product that visualizes sound direction, int
 
 `Python` `YAMNet` `ONNX Runtime` `Audio Processing` `Silero VAD`
 
-[Official website](https://sovis-team.github.io/) · [Windows source](https://github.com/SOVIS-Team/SoundVisualizer-Windows) · [Android source](https://github.com/SOVIS-Team/SoundVisualizer-Android)  
+[Official website](https://sovis-team.github.io/) · [Windows source](https://github.com/SOVIS-TEAM/SoundVisualizer-Windows) · [Android source](https://github.com/SOVIS-TEAM/SoundVisualizer-Android)  
 [Microsoft Store](https://apps.microsoft.com/detail/9ngh48vcrfw2) · [ONE Store](https://m.onestore.co.kr/v2/ko-kr/app/0001013096) · [Press coverage](https://www.gamechosun.co.kr/webzine/article/view.php?bid=11&from=articlelist&no=227860) · [HearingTracker](https://www.hearingtracker.com/apps/sound-alerts) · [AlternativeTo](https://alternativeto.net/software/soundvisualizer/about/)
 
-### 02 · MARC 2026 — Multi-Camera Vision-Language Grounding
+---
+
+### MARC 2026
+
+**Multi-Camera Vision-Language Grounding**
 
 An AI robotics competition project associated with IEEE MetaCom 2026. The system interprets natural-language spatial relationships, locates target objects across camera views and estimates their 3D coordinates.
 
 **Role:** Five-member Team Leader · AI System & Submission Lead
+
+**Key implementations and improvements**
 
 - Combined YOLOE multi-camera detection with MobileCLIP2 scene ranking and refined detection.
 - Implemented evidence preservation, spatial relationship revalidation, coordinate estimation and uncertainty-aware abstention.
@@ -72,11 +134,15 @@ An AI robotics competition project associated with IEEE MetaCom 2026. The system
 
 `Python` `ROS 2` `YOLOE` `MobileCLIP2` `Docker` `3D Geometry`
 
-### 03 · CampusScanner — MEVI
+---
+
+### CampusScanner
 
 A discovery and comparison platform for international university summer and winter schools, initiated from my experience studying at Grenoble INP.
 
 **Role:** Co-founder · Product & Full-stack Developer
+
+**Key implementations and improvements**
 
 - Co-developed program search, filters, comparisons, bookmarks and user features.
 - Built data collection, normalization, source tracking, review and update workflows using official university sources.
@@ -86,13 +152,62 @@ A discovery and comparison platform for international university summer and wint
 
 [Live service](https://campusscanner.com/) · [MEVI website](https://mevi-team.github.io/) · [GitHub organization](https://github.com/MEVI-TEAM)
 
-### Other Projects
+---
 
-| Project | Description & contribution | Stack |
-| :--- | :--- | :--- |
-| **TravelBirdy** | AI & Data Lead for a domestic travel recommendation service developed through the Korea Student Aid Foundation mentoring program. Implemented tourism data normalization, itinerary generation, validation and backend callback integration. | `Python` `FastAPI` `Gemini` `Pydantic` |
-| **[A Cinematic Journey](https://my-travel-app-zeta.vercel.app/)** | Solo product development of an AI-powered personalized travel itinerary service with OAuth, usage passes, saved itineraries, PDF generation and normalized model responses. [Source](https://github.com/P-garam/my-travel-app) | `React` `TypeScript` `Supabase` `Gemini` |
-| **[BDA Power Consumption Forecasting](https://github.com/P-garam/BDA-power-consumption-analysis)** | Time-series forecasting for 13 smart-factory machines, with a Prophet + XGBoost hybrid model. Validation MAE 89.67 W and SMAPE 0.23%. | `Python` `pandas` `Prophet` `XGBoost` |
+### TravelBirdy
+
+**Team project · Korea Student Aid Foundation mentoring program | AI & Data Lead**
+
+An AI service recommending domestic travel destinations and itineraries according to user preferences.
+
+**Key implementations**
+
+- Tourism data normalization, place mapping and Gemini-based itinerary recommendation.
+- FastAPI recommendation server and Pydantic response validation.
+- Spring Boot callback integration and coordination of AI/data development.
+
+`Python` `FastAPI` `Gemini` `Pydantic` `REST API`
+
+---
+
+### A Cinematic Journey
+
+**Personal project | Solo Developer**
+
+An AI web service turning destination, duration and preferences into a personalized, cinematic travel itinerary.
+
+**Key implementations**
+
+- End-to-end product planning, UI/UX and full-stack development.
+- Gemini itinerary generation, Supabase Edge Functions response normalization and API key protection.
+- OAuth, usage passes, saved itineraries, PDF export, responsive UI and Vercel deployment.
+
+`React` `TypeScript` `Vite` `Supabase` `Gemini` `Vercel`
+
+**[Live service](https://my-travel-app-zeta.vercel.app/) · [GitHub](https://github.com/P-garam/my-travel-app)**
+
+---
+
+### BDA Power Forecasting
+
+**Data analysis competition | Time-series & Machine Learning**
+
+Analyzed power consumption across 13 smart-factory machines and forecast future energy usage, estimated electricity costs and carbon emissions.
+
+**Key implementations**
+
+- Time-series preprocessing, hourly aggregation and machine-level consumption analysis.
+- Hybrid Prophet seasonality forecasting with XGBoost residual correction.
+
+| Validation MAE | Validation RMSE | Validation SMAPE |
+| :---: | :---: | :---: |
+| **89.67 W** | **113.1 W** | **0.23%** |
+
+`Python` `pandas` `Prophet` `XGBoost` `Time-series Analysis`
+
+**[GitHub](https://github.com/P-garam/BDA-power-consumption-analysis)**
+
+---
 
 ## Education & Activities
 
