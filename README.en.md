@@ -39,22 +39,28 @@ Projects: [MonoRouter](#monorouter) · [MonoGPT](#monogpt)
 
 ## Featured Projects
 
-| Project | Role | Highlights |
-| :--- | :--- | :--- |
-| **[MonoRouter](#monorouter)** | AI Platform Developer | Multi-LLM API · authentication · routing · billing · AWS deployment |
-| **[MonoGPT](#monogpt)** | AI Developer | Image-generation input preprocessing and quality improvement |
-| **[SoundVisualizer](#soundvisualizer)** | AI Inference Engineer | Real-time audio AI · Windows/Android releases · three competition distinctions |
-| **[MARC 2026](#marc-2026)** | Team Leader · AI System Lead | Multi-camera detection · spatial reasoning · 3D coordinates |
-| **[CampusScanner](#campusscanner)** | Co-founder · Developer | International program discovery · data pipeline · public beta |
-| **[TravelBirdy](#travelbirdy)** | AI & Data Lead | Tourism data normalization · AI recommendation server · integration |
-| **[A Cinematic Journey](#a-cinematic-journey)** | Solo Developer | AI itineraries · usage passes · PDF · web deployment |
-| **[BDA Power Forecasting](#bda-power-forecasting)** | Data & ML Developer | Prophet + XGBoost time-series forecasting |
+| Project | Organization / Program | Role | Highlights |
+| :--- | :--- | :--- | :--- | :--- |
+| **[MonoRouter](#monorouter)** | MonoFlow internship | AI Platform Developer | Multi-LLM API · authentication · routing · billing · AWS deployment |
+| **[MonoGPT](#monogpt)** | MonoFlow internship | AI Developer | Image-generation input preprocessing and quality improvement |
+| **[SoundVisualizer](#soundvisualizer)** | SOVIS · University team project | AI Inference Engineer | Real-time audio AI · Windows/Android releases · three competition distinctions |
+| **[MARC 2026](#marc-2026)** | Meta-Sejong AI Robotics Challenge · SOVIS | Team Leader · AI System Lead | Multi-camera detection · spatial reasoning · 3D coordinates |
+| **[CampusScanner](#campusscanner)** | MEVI team | Co-founder · Developer | International program discovery · data pipeline · public beta |
+| **[TravelBirdy](#travelbirdy)** | Korea Student Aid Foundation · Social Leader University Student Mentoring | AI & Data Lead | Tourism data normalization · AI recommendation server · integration |
+| **[A Cinematic Journey](#a-cinematic-journey)** | Personal project | Solo Developer | AI itineraries · usage passes · PDF · web deployment |
+| **[BDA Power Forecasting](#bda-power-forecasting)** | 4th B.D.A. Recruitment-linked Data Analysis Competition | Data & ML Developer | Prophet + XGBoost time-series forecasting |
 
 ---
 
-### MonoRouter
+<a name="monorouter"></a>
 
-**Professional experience · MonoFlow | AI Platform Developer**
+## 01. MonoRouter
+
+**Multi-LLM API Gateway**
+
+**Organization / Program:** MonoFlow internship
+
+**Role:** AI Platform Developer
 
 A multi-provider LLM gateway offering an OpenAI-compatible API with integrated authentication, routing, usage and cost management.
 
@@ -72,9 +78,15 @@ A multi-provider LLM gateway offering an OpenAI-compatible API with integrated a
 
 ---
 
-### MonoGPT
+<a name="monogpt"></a>
 
-**Professional experience · MonoFlow | AI Developer**
+## 02. MonoGPT
+
+**Generative AI Quality Improvement**
+
+**Organization / Program:** MonoFlow internship
+
+**Role:** AI Developer
 
 An enterprise generative AI service where I worked on image-generation input quality and service reliability.
 
@@ -91,7 +103,13 @@ An enterprise generative AI service where I worked on image-generation input qua
 
 ---
 
-### SoundVisualizer
+<a name="soundvisualizer"></a>
+
+## 03. SoundVisualizer
+
+**Real-time Audio AI & Accessibility**
+
+**Organization / Program:** SOVIS · University team project
 
 A Windows and Android accessibility product that visualizes sound direction, intensity and categories in real time for deaf and hard-of-hearing users.
 
@@ -118,9 +136,13 @@ A Windows and Android accessibility product that visualizes sound direction, int
 
 ---
 
-### MARC 2026
+<a name="marc-2026"></a>
+
+## 04. MARC 2026
 
 **Multi-Camera Vision-Language Grounding**
+
+**Organization / Program:** Meta-Sejong AI Robotics Challenge · SOVIS
 
 An AI robotics competition project associated with IEEE MetaCom 2026. The system interprets natural-language spatial relationships, locates target objects across camera views and estimates their 3D coordinates.
 
@@ -136,7 +158,13 @@ An AI robotics competition project associated with IEEE MetaCom 2026. The system
 
 ---
 
-### CampusScanner
+<a name="campusscanner"></a>
+
+## 05. CampusScanner
+
+**International University Program Discovery**
+
+**Organization / Program:** MEVI team
 
 A discovery and comparison platform for international university summer and winter schools, initiated from my experience studying at Grenoble INP.
 
@@ -154,9 +182,15 @@ A discovery and comparison platform for international university summer and wint
 
 ---
 
-### TravelBirdy
+<a name="travelbirdy"></a>
 
-**Team project · Korea Student Aid Foundation mentoring program | AI & Data Lead**
+## 06. TravelBirdy
+
+**AI Domestic Travel Recommendations**
+
+**Organization / Program:** Korea Student Aid Foundation · Social Leader University Student Mentoring
+
+**Role:** AI & Data Lead
 
 An AI service recommending domestic travel destinations and itineraries according to user preferences.
 
@@ -170,9 +204,15 @@ An AI service recommending domestic travel destinations and itineraries accordin
 
 ---
 
-### A Cinematic Journey
+<a name="a-cinematic-journey"></a>
 
-**Personal project | Solo Developer**
+## 07. A Cinematic Journey
+
+**Personalized AI Travel Itineraries**
+
+**Organization / Program:** Personal project
+
+**Role:** Solo Developer
 
 An AI web service turning destination, duration and preferences into a personalized, cinematic travel itinerary.
 
@@ -188,9 +228,15 @@ An AI web service turning destination, duration and preferences into a personali
 
 ---
 
-### BDA Power Forecasting
+<a name="bda-power-forecasting"></a>
 
-**Data analysis competition | Time-series & Machine Learning**
+## 08. BDA Power Forecasting
+
+**Smart Factory Power Consumption Forecasting**
+
+**Organization / Program:** 4th B.D.A. Recruitment-linked Data Analysis Competition
+
+**Role:** Time-series & Machine Learning
 
 Analyzed power consumption across 13 smart-factory machines and forecast future energy usage, estimated electricity costs and carbon emissions.
 
