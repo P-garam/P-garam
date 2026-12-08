@@ -43,22 +43,28 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ## Featured Projects
 
-| 프로젝트 | 담당 역할 | 핵심 구현 및 성과 |
-| :--- | :--- | :--- |
-| **[MonoRouter](#monorouter)** | AI Platform Developer | 멀티 LLM API · 인증 · 라우팅 · 과금 · AWS 배포 |
-| **[MonoGPT](#monogpt)** | AI Developer | 이미지 생성 입력 전처리 · 서비스 품질 개선 |
-| **[SoundVisualizer](#soundvisualizer)** | AI Inference Engineer | 실시간 오디오 AI · Windows/Android 출시 · 수상·입선 3건 |
-| **[MARC 2026](#marc-2026)** | 5인 팀장 · AI System Lead | 멀티 카메라 객체 탐색 · 공간 관계 검증 · 3D 좌표 추정 |
-| **[CampusScanner](#campusscanner)** | 공동대표 · 공동 개발자 | 해외 대학 단기 프로그램 탐색 · 데이터 파이프라인 · 공개 베타 |
-| **[TravelBirdy](#travelbirdy)** | AI & Data Lead | 관광지 데이터 정규화 · AI 추천 서버 · 백엔드 연동 |
-| **[여행 한 편](#a-cinematic-journey)** | 1인 기획·개발 | AI 여행 일정 생성 · 이용권 · PDF · 웹서비스 배포 |
-| **[BDA 전력 소비 예측](#bda-power-forecasting)** | 데이터 분석·ML 개발 | Prophet + XGBoost · 시계열 예측 |
+| 프로젝트 | 소속·활동 | 담당 역할 | 핵심 구현 및 성과 |
+| :--- | :--- | :--- | :--- |
+| **[MonoRouter](#monorouter)** | 모노플로우 인턴 | AI Platform Developer | 멀티 LLM API · 인증 · 라우팅 · 과금 · AWS 배포 |
+| **[MonoGPT](#monogpt)** | 모노플로우 인턴 | AI Developer | 이미지 생성 입력 전처리 · 서비스 품질 개선 |
+| **[SoundVisualizer](#soundvisualizer)** | SOVIS · 전공 팀 프로젝트 | AI Inference Engineer | 실시간 오디오 AI · Windows/Android 출시 · 수상·입선 3건 |
+| **[MARC 2026](#marc-2026)** | Meta-Sejong AI Robotics Challenge · SOVIS | 5인 팀장 · AI System Lead | 멀티 카메라 객체 탐색 · 공간 관계 검증 · 3D 좌표 추정 |
+| **[CampusScanner](#campusscanner)** | MEVI 팀 | 공동대표 · 공동 개발자 | 해외 대학 단기 프로그램 탐색 · 데이터 파이프라인 · 공개 베타 |
+| **[TravelBirdy](#travelbirdy)** | 한국장학재단 사회리더 대학생 멘토링 | AI & Data Lead | 관광지 데이터 정규화 · AI 추천 서버 · 백엔드 연동 |
+| **[여행 한 편](#a-cinematic-journey)** | 개인 프로젝트 | 1인 기획·개발 | AI 여행 일정 생성 · 이용권 · PDF · 웹서비스 배포 |
+| **[BDA 전력 소비 예측](#bda-power-forecasting)** | 제4회 B.D.A. 채용연계 데이터 분석 공모전 | 데이터 분석·ML 개발 | Prophet + XGBoost · 시계열 예측 |
 
 ---
 
-### MonoRouter
+<a name="monorouter"></a>
 
-**기업 실무 · MonoFlow | AI Platform Developer**
+## 01. MonoRouter
+
+**멀티 LLM API 라우팅 플랫폼**
+
+**소속·활동:** 모노플로우 인턴
+
+**Role:** AI Platform Developer
 
 여러 AI 모델과 Provider를 단일 OpenAI 호환 API로 이용하고, 인증·라우팅·사용량·비용 관리까지 통합하는 LLM API 플랫폼입니다.
 
@@ -76,9 +82,15 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ---
 
-### MonoGPT
+<a name="monogpt"></a>
 
-**기업 실무 · MonoFlow | AI Developer**
+## 02. MonoGPT
+
+**생성형 AI 이미지 품질 개선**
+
+**소속·활동:** 모노플로우 인턴
+
+**Role:** AI Developer
 
 기업·공공기관용 생성형 AI 서비스로, 이미지 생성 요청의 품질 개선과 서비스 안정화에 참여했습니다.
 
@@ -95,7 +107,13 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ---
 
-### SoundVisualizer
+<a name="soundvisualizer"></a>
+
+## 03. SoundVisualizer
+
+**실시간 오디오 AI 및 청각 접근성**
+
+**소속·활동:** SOVIS · 전공 팀 프로젝트
 
 청각장애인·난청인이 게임과 일상에서 소리의 방향·세기·종류를 실시간으로 인지할 수 있는 Windows·Android 접근성 소프트웨어입니다.
 
@@ -128,9 +146,13 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ---
 
-### MARC 2026
+<a name="marc-2026"></a>
 
-**Multi-Camera Vision-Language Grounding**
+## 04. MARC 2026
+
+**멀티 카메라 객체 탐색 및 3D 좌표 추정**
+
+**소속·활동:** Meta-Sejong AI Robotics Challenge · SOVIS
 
 IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어진 목표 물체와 랜드마크의 관계를 이해하고 다중 카메라 영상에서 목표의 3D 좌표를 추정하는 시스템입니다.
 
@@ -146,7 +168,13 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 ---
 
-### CampusScanner
+<a name="campusscanner"></a>
+
+## 05. CampusScanner
+
+**해외 대학 단기 프로그램 탐색 플랫폼**
+
+**소속·활동:** MEVI 팀
 
 한국 대학생을 위한 해외 대학 Summer·Winter School 탐색·비교 플랫폼입니다. Grenoble INP 참가 경험에서 출발해 최초 기획하고 공동 개발했습니다.
 
@@ -164,9 +192,15 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 ---
 
-### TravelBirdy
+<a name="travelbirdy"></a>
 
-**팀 프로젝트 · 한국장학재단 사회리더 대학생 멘토링 | AI & Data Lead**
+## 06. TravelBirdy
+
+**AI 국내 여행 일정 추천**
+
+**소속·활동:** 한국장학재단 사회리더 대학생 멘토링
+
+**Role:** AI & Data Lead
 
 사용자의 여행 조건에 맞는 국내 관광지와 일정을 추천하는 AI 여행 서비스입니다.
 
@@ -180,9 +214,15 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 ---
 
-### A Cinematic Journey
+<a name="a-cinematic-journey"></a>
 
-**여행 한 편 · 개인 프로젝트 | Solo Developer**
+## 07. 여행 한 편
+
+**여행 한 편 · AI 맞춤형 여행 시나리오**
+
+**소속·활동:** 개인 프로젝트
+
+**Role:** Solo Developer
 
 목적지·기간·취향을 입력하면 AI가 개인화된 여행 일정을 영화 시나리오처럼 생성하는 웹서비스입니다.
 
@@ -198,9 +238,15 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 ---
 
-### BDA Power Forecasting
+<a name="bda-power-forecasting"></a>
 
-**데이터 분석 공모전 | Time-series & Machine Learning**
+## 08. BDA 전력 소비 예측
+
+**스마트 팩토리 전력 소비 예측**
+
+**소속·활동:** 제4회 B.D.A. 채용연계 데이터 분석 공모전
+
+**Role:** Time-series & Machine Learning
 
 스마트 팩토리 13개 설비의 전력 소비 패턴을 분석하고 향후 소비량과 예상 비용·탄소 배출량을 예측하는 프로젝트입니다.
 
