@@ -29,14 +29,9 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ### MonoFlow — AI 서비스 및 플랫폼 개발
 
-기업·공공기관용 생성형 AI 서비스의 품질 개선과 멀티 LLM API 플랫폼 개발을 담당합니다.
+기업·공공기관용 생성형 AI 서비스의 품질 개선과 멀티 LLM API 플랫폼 개발을 담당합니다. B2B 고객 미팅, 제품 시연 및 AI 서비스 활용 교육에도 참여했으며, 현장실습 이후 학업과 병행하는 근무 연장 제의를 받았습니다.
 
-- **MonoRouter:** 단일 OpenAI 호환 API로 여러 AI 모델을 이용하는 플랫폼. 모델·Provider 라우팅, API Key 인증, 사용량·과금, 결제 및 운영 콘솔 개발. AWS 배포 및 내부 테스트 진행.
-- **MonoGPT:** 이미지 생성 실패 사례 분석, 모델 호출 전 입력 전처리 알고리즘 개발, 서비스 QA 및 품질 개선.
-- B2B 고객 미팅, 제품 시연 및 AI 서비스 활용 교육 참여.
-- 현장실습 이후 학업과 병행하는 근무 연장 제의 수령.
-
-[MonoGPT 서비스](https://monogpt.kr/) · [제품 소개](https://monogpt.kr/about) · [MonoRouter 도움말](https://monogpt.kr/support/kr/collections/monorouter)
+담당 프로젝트: [MonoRouter](#monorouter) · [MonoGPT](#monogpt)
 
 ## Awards
 
@@ -48,11 +43,70 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 ## Featured Projects
 
-### 01 · SoundVisualizer — SOVIS
+| 프로젝트 | 담당 역할 | 핵심 구현 및 성과 |
+| :--- | :--- | :--- |
+| **[MonoRouter](#monorouter)** | AI Platform Developer | 멀티 LLM API · 인증 · 라우팅 · 과금 · AWS 배포 |
+| **[MonoGPT](#monogpt)** | AI Developer | 이미지 생성 입력 전처리 · 서비스 품질 개선 |
+| **[SoundVisualizer](#soundvisualizer)** | AI Inference Engineer | 실시간 오디오 AI · Windows/Android 출시 · 수상·입선 3건 |
+| **[MARC 2026](#marc-2026)** | 5인 팀장 · AI System Lead | 멀티 카메라 객체 탐색 · 공간 관계 검증 · 3D 좌표 추정 |
+| **[CampusScanner](#campusscanner)** | 공동대표 · 공동 개발자 | 해외 대학 단기 프로그램 탐색 · 데이터 파이프라인 · 공개 베타 |
+| **[TravelBirdy](#travelbirdy)** | AI & Data Lead | 관광지 데이터 정규화 · AI 추천 서버 · 백엔드 연동 |
+| **[여행 한 편](#a-cinematic-journey)** | 1인 기획·개발 | AI 여행 일정 생성 · 이용권 · PDF · 웹서비스 배포 |
+| **[BDA 전력 소비 예측](#bda-power-forecasting)** | 데이터 분석·ML 개발 | Prophet + XGBoost · 시계열 예측 |
+
+---
+
+### MonoRouter
+
+**기업 실무 · MonoFlow | AI Platform Developer**
+
+여러 AI 모델과 Provider를 단일 OpenAI 호환 API로 이용하고, 인증·라우팅·사용량·비용 관리까지 통합하는 LLM API 플랫폼입니다.
+
+**주요 구현**
+
+- API 게이트웨이, 모델·Provider 카탈로그, 어댑터와 라우팅 후보 선택·실패 처리.
+- API Key 발급·검증·회수, 요청 승인 및 BYOK 연동 관리 구조.
+- 사용량 기록, 비용 예약·정산·복구, 크레딧 관리, 결제 및 과금 흐름.
+- 사용량·활동·로그 운영 콘솔, 기업 견적 문의 및 이메일 알림.
+- AWS 배포와 도메인 연결, 내부 테스트 진행.
+
+`TypeScript` `Node.js` `PostgreSQL` `SQLite` `AWS` `LLM APIs`
+
+**[공식 도움말](https://monogpt.kr/support/kr/collections/monorouter)**
+
+---
+
+### MonoGPT
+
+**기업 실무 · MonoFlow | AI Developer**
+
+기업·공공기관용 생성형 AI 서비스로, 이미지 생성 요청의 품질 개선과 서비스 안정화에 참여했습니다.
+
+**주요 구현 및 개선**
+
+- 이미지 생성 실패 사례 재현 및 사용자 요청·모델 호출 조건 분석.
+- 모델 호출 이전 입력을 보정하는 전처리 알고리즘 개발.
+- 변경 전후 동일 조건의 이미지 생성 결과 비교 및 서비스 QA.
+- 감사 로그 CSV 오류 확인, LLM Wiki 개인화 QA 및 외부 MCP 연동 조사.
+
+`Generative AI` `Input Preprocessing` `QA` `MCP`
+
+**[서비스](https://monogpt.kr/) · [제품 소개](https://monogpt.kr/about)**
+
+---
+
+### SoundVisualizer
 
 청각장애인·난청인이 게임과 일상에서 소리의 방향·세기·종류를 실시간으로 인지할 수 있는 Windows·Android 접근성 소프트웨어입니다.
 
+<p align="center">
+  <a href="https://github.com/SOVIS-TEAM/SoundVisualizer-Windows"><img src="https://raw.githubusercontent.com/SOVIS-TEAM/SoundVisualizer-Windows/main/docs/images/readme_screens.png" alt="SoundVisualizer Windows overlay" width="48%"></a>
+  <a href="https://github.com/SOVIS-TEAM/SoundVisualizer-Android"><img src="https://raw.githubusercontent.com/SOVIS-TEAM/SoundVisualizer-Android/develop/docs/images/readme_banner.png" alt="SoundVisualizer Android overlay" width="48%"></a>
+</p>
+
 **Role:** AI Inference Engineer · Windows / Android AI 담당
+
+**주요 구현 및 개선**
 
 - 16kHz mono 및 log-mel 입력 전처리, 학습 데이터 정제·정규화.
 - YAMNet ONNX 521개 클래스의 3개 범주 매핑, 전이학습 실험 및 Gunshot Booster 결합.
@@ -69,14 +123,20 @@ LLM 플랫폼, 실시간 AI 추론, 웹서비스 기획·개발·배포를 경�
 
 `Python` `YAMNet` `ONNX Runtime` `Audio Processing` `Silero VAD`
 
-[공식 홈페이지](https://sovis-team.github.io/) · [Windows GitHub](https://github.com/SOVIS-Team/SoundVisualizer-Windows) · [Android GitHub](https://github.com/SOVIS-Team/SoundVisualizer-Android)  
+[공식 홈페이지](https://sovis-team.github.io/) · [Windows GitHub](https://github.com/SOVIS-TEAM/SoundVisualizer-Windows) · [Android GitHub](https://github.com/SOVIS-TEAM/SoundVisualizer-Android)  
 [Microsoft Store](https://apps.microsoft.com/detail/9ngh48vcrfw2) · [원스토어](https://m.onestore.co.kr/v2/ko-kr/app/0001013096) · [게임조선 기사](https://www.gamechosun.co.kr/webzine/article/view.php?bid=11&from=articlelist&no=227860) · [HearingTracker](https://www.hearingtracker.com/apps/sound-alerts) · [AlternativeTo](https://alternativeto.net/software/soundvisualizer/about/)
 
-### 02 · MARC 2026 — Multi-Camera Vision-Language Grounding
+---
+
+### MARC 2026
+
+**Multi-Camera Vision-Language Grounding**
 
 IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어진 목표 물체와 랜드마크의 관계를 이해하고 다중 카메라 영상에서 목표의 3D 좌표를 추정하는 시스템입니다.
 
 **Role:** 5인 팀장 · AI System & Submission Lead
+
+**주요 구현 및 개선**
 
 - YOLOE 다중 카메라 탐지와 MobileCLIP2 장면 평가를 결합한 정밀 탐지 구조 설계.
 - 탐지 근거 보존, 공간 관계 재검증, 3D 좌표 추정 및 불확실한 응답 보류 구조 적용.
@@ -84,11 +144,15 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 `Python` `ROS 2` `YOLOE` `MobileCLIP2` `Docker` `3D Geometry`
 
-### 03 · CampusScanner — MEVI
+---
+
+### CampusScanner
 
 한국 대학생을 위한 해외 대학 Summer·Winter School 탐색·비교 플랫폼입니다. Grenoble INP 참가 경험에서 출발해 최초 기획하고 공동 개발했습니다.
 
 **Role:** 공동대표 · Product & Full-stack Developer
+
+**주요 구현 및 개선**
 
 - 국가·시즌·연도별 탐색, 일정·참가비·마감일 비교, 북마크 및 사용자 기능 개발.
 - 대학 공식 웹·PDF 기반 데이터 수집·정규화, 출처 관리, 검수·공개 및 변경 감지 파이프라인 구축.
@@ -98,13 +162,62 @@ IEEE MetaCom 2026 연계 Meta-Sejong AI Robotics Challenge. 자연어로 주어�
 
 [Live Service](https://campusscanner.com/) · [MEVI 홈페이지](https://mevi-team.github.io/) · [GitHub Organization](https://github.com/MEVI-TEAM)
 
-### Other Projects
+---
 
-| 프로젝트 | 소개 및 개인 기여 | 기술 |
-| :--- | :--- | :--- |
-| **TravelBirdy** | 한국장학재단 사회리더 대학생 멘토링 팀 프로젝트. 국내 여행 일정 추천 서비스의 AI·데이터 파트장으로 관광지 데이터 정규화, Gemini 추천 로직, 응답 검증 및 Spring Boot Callback 연동 구현 | `Python` `FastAPI` `Gemini` `Pydantic` |
-| **[여행 한 편](https://my-travel-app-zeta.vercel.app/)** | AI 맞춤형 여행 시나리오 생성 웹서비스. 1인 기획·개발·배포, OAuth, 이용권, 보관함, PDF 생성 및 응답 정규화 구현. [GitHub](https://github.com/P-garam/my-travel-app) | `React` `TypeScript` `Supabase` `Gemini` |
-| **[BDA 전력 소비 예측](https://github.com/P-garam/BDA-power-consumption-analysis)** | 스마트 팩토리 13개 설비의 전력 소비 분석 및 예측. 시계열 전처리, Prophet + XGBoost 하이브리드 모델 구현, MAE 89.67W · SMAPE 0.23% (검증 데이터) | `Python` `pandas` `Prophet` `XGBoost` |
+### TravelBirdy
+
+**팀 프로젝트 · 한국장학재단 사회리더 대학생 멘토링 | AI & Data Lead**
+
+사용자의 여행 조건에 맞는 국내 관광지와 일정을 추천하는 AI 여행 서비스입니다.
+
+**주요 구현**
+
+- 관광지 데이터 정규화 및 장소 매핑, Gemini 기반 여행 일정 추천 로직 개발.
+- FastAPI 추천 서버 및 Pydantic 응답 검증 구조 구현.
+- Spring Boot 백엔드와 Callback 인터페이스 연동, 팀 내 AI·데이터 개발 조율.
+
+`Python` `FastAPI` `Gemini` `Pydantic` `REST API`
+
+---
+
+### A Cinematic Journey
+
+**여행 한 편 · 개인 프로젝트 | Solo Developer**
+
+목적지·기간·취향을 입력하면 AI가 개인화된 여행 일정을 영화 시나리오처럼 생성하는 웹서비스입니다.
+
+**주요 구현**
+
+- 서비스 콘셉트, UI/UX 및 풀스택 아키텍처 설계·개발.
+- Gemini 기반 일정 생성, Supabase Edge Functions 응답 정규화와 API Key 보호.
+- OAuth 로그인, 이용권 및 보관함, PDF 생성, 반응형 UI와 Vercel 배포.
+
+`React` `TypeScript` `Vite` `Supabase` `Gemini` `Vercel`
+
+**[Live Service](https://my-travel-app-zeta.vercel.app/) · [GitHub](https://github.com/P-garam/my-travel-app)**
+
+---
+
+### BDA Power Forecasting
+
+**데이터 분석 공모전 | Time-series & Machine Learning**
+
+스마트 팩토리 13개 설비의 전력 소비 패턴을 분석하고 향후 소비량과 예상 비용·탄소 배출량을 예측하는 프로젝트입니다.
+
+**주요 구현**
+
+- 시계열 전처리 및 시간 단위 집계, 설비별 전력 소비 패턴 분석.
+- Prophet 계절성 예측과 XGBoost 잔차 보정을 결합한 하이브리드 모델 구현.
+
+| 검증 MAE | 검증 RMSE | 검증 SMAPE |
+| :---: | :---: | :---: |
+| **89.67 W** | **113.1 W** | **0.23%** |
+
+`Python` `pandas` `Prophet` `XGBoost` `Time-series Analysis`
+
+**[GitHub](https://github.com/P-garam/BDA-power-consumption-analysis)**
+
+---
 
 ## Education & Activities
 
